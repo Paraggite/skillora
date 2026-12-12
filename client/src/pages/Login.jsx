@@ -143,6 +143,7 @@ export default function Login() {
 
             </div>
             <p>opa@gmail.com   password= 123456789</p>
+            <p>company netlink@gmail.com password 123456789</p>
             <p className="text-[11px] text-gray-400 mt-4">
                 © 2026 Skillora. All rights reserved.
             </p>
