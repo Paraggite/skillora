@@ -1,0 +1,14 @@
+{
+  "name": "skillora",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "dependencies": {
+    "groq-sdk": "^1.6.0"
+  }
+}
